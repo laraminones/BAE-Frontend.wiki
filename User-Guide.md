@@ -232,3 +232,54 @@ Then, update the fields you want to modify, click on _Next_ over the steps and t
 ![055-Update-Resource](https://github.com/laraminones/BAE-Frontend/assets/49403564/7fedcc62-33cc-478b-afec-820353bb49af)
 ![056-Update-Resource-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/7bfe3649-8fff-4179-a769-7cc3351de478)
 
+## Manage product specifications
+
+Product Specifications represent the product being offered, both digital and physical. To list your product specifications go to _My Offerings_ section and click on _Product Specifications_.
+
+![057-Product-Specifications](https://github.com/laraminones/BAE-Frontend/assets/49403564/b71a253d-cdd1-40f2-9312-1b6d235a0dc6)
+
+In the same way as catalogues, services and resources, product specifications can be filtered by state by clicking on _Filter by state_ and choosing the appropriate properties.
+
+![058-Product-Spec-Filters](https://github.com/laraminones/BAE-Frontend/assets/49403564/806fe89e-29dc-401d-be0d-befbd940eeaa)
+
+To create a new product specification click on _Add new product specification_.
+
+![059-Select-Create-Product](https://github.com/laraminones/BAE-Frontend/assets/49403564/e9141bb7-8616-4094-9d65-6445335024a4)
+
+As it happened with services and resources, the product specification creation form has several steps.
+
+In the displayed view, provide the general information of the product spec. including its name, version, and an optional description. In addition, you have to include the product brand (Your brand), and an ID number which identifies the product in your environment. Then, click on _Next_.
+
+![060-Create-Product-General](https://github.com/laraminones/BAE-Frontend/assets/49403564/7ef6e6ec-6148-4791-ba52-ec4ebfa1ce3d)
+
+In the next step, you can choose whether your product specification is a bundle or not. Product bundles are logical containers that allow you to sell multiple products as if it were a single one. Once you have selected the right option click on _Next_.
+
+![061-Create-Product-Bundle](https://github.com/laraminones/BAE-Frontend/assets/49403564/94cac980-45e7-4703-a4f7-d1177da1fcaa)
+
+If you have decided to create a bundle, you will be required to choose 2 or more product specs to be included in the bundle. You can select the products that you want to add to the bundle by clicking the check button next to them.
+
+![062-Create-Product-Spec-Bundle-Select](https://github.com/laraminones/BAE-Frontend/assets/49403564/58a8e070-5521-4a27-a86c-eff4794d5d94)
+
+The next step in the creation of a product is including its compliance profile.
+
+![063-Create-Product-Compliance](https://github.com/laraminones/BAE-Frontend/assets/49403564/086d6703-9b73-466d-9158-514b54ed705e)
+
+For including a certification to the compliance profile you should click the _Add Compliance Profile_ button and then the _Plus_ button next to the certification that you want to add.
+
+![064-Create-Product-Compliance-Dropdown](https://github.com/laraminones/BAE-Frontend/assets/49403564/c8cf388c-24fd-4c21-8077-dd0c3261219a)
+
+Once you've selected the certification you should fill its value field by adding a link to the certification archive or, alternatively, you can click the _Upload_ button and upload the certification archive from your computer.
+
+![065-Create-Compliance-Add-Value](https://github.com/laraminones/BAE-Frontend/assets/49403564/68efb825-84f4-4981-a66d-5417174df997)
+![066-Create-Compliance-Upload](https://github.com/laraminones/BAE-Frontend/assets/49403564/d7eacccf-ac80-468e-be25-41c0dc7c35ef)
+
+Whenever you've finished adding certifications you should click on _Next_ button.
+
+![067-Create-Product-Compliance-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/f34b3b86-2075-4aa4-99a6-f3d25cf07fa9)
+
+The next step in the creation of a product is including its characteristics. For including a new characteristic click on _Create new characteristic_.
+
+![068-Create-Product-Chars](https://github.com/laraminones/BAE-Frontend/assets/49403564/5fbe9d4c-8af8-427d-9cd0-4c1c45e5bb65)
+
+
+
