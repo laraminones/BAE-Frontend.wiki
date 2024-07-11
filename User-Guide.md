@@ -83,3 +83,10 @@ Then edit the corresponding fields, click on _Next_ and then on _Update category
 
 # Seller
 
+If the user of the Business API Ecosystem has the Seller role, they will be able to monetize their products by creating, catalogs, product specifications and product offerings. All these objects are managed accessing _My Offerings_ section located in the user menu.
+
+![020-Select-MyOfferings](https://github.com/laraminones/BAE-Frontend/assets/49403564/b6b37a7b-5062-413c-9559-9a5d2186fa1f)
+
+## Manage catalogs
+
+
