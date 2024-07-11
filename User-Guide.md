@@ -151,7 +151,7 @@ Once you've selected the type of characteristic that you want to create you shou
 
 ![037-Create-Service-Char-Add-Val](https://github.com/laraminones/BAE-Frontend/assets/49403564/a81c83da-ecde-4321-bc38-f93df90cd449)
 
-Additionally you can delete any value you've created by clicking on the _Delete_ button next to the value itself. 
+Additionally you can delete any value you've created by clicking on the _Delete_ button next to the value itself and select the default value for the characteristic by clicking on the check button of the specific value (the one with the blue check next to it is the default value). 
 
 Whenever you finish filling the characteristic's information you should click the _Save characteristic_ button.
 
@@ -161,7 +161,7 @@ On the characteristic's list preview you can also remove any characteristic by c
 
 ![039-Create-Service-Char-List](https://github.com/laraminones/BAE-Frontend/assets/49403564/24cb3583-5021-4b3c-b52e-349c5b639165)
 
-If you're done with the characteristics you can click the _Finish_" button which will lead you to the service's preview.
+If you're done with the characteristics you can click the _Finish_ button which will lead you to the service's preview.
 
 ![040-Create-Service-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/a7124851-728b-4866-be1c-62e15991cb79)
 
@@ -175,4 +175,60 @@ Then, update the fields you want to modify, click on _Next_ over the steps and t
 
 ![042-Update-Service](https://github.com/laraminones/BAE-Frontend/assets/49403564/872a4c61-f6ad-478b-8666-2476ea925b24)
 ![043-Update-Service-Finish](https://github.com/laraminones/BAE-Frontend/assets/49403564/a57a47ce-91bc-496c-976b-bdfbec513c51)
+
+## Manage resource specifications
+
+This section contains the resources the seller has created.
+
+![044-Resource-Specs](https://github.com/laraminones/BAE-Frontend/assets/49403564/86ceb1be-7b49-4e6f-be73-c19ab463bb63)
+
+Additionally, it is possible to filter the shown resources by its state. To do that, click on _Filter by state_ and choose the required parameters.
+
+![045-Filter-Resources-By-state](https://github.com/laraminones/BAE-Frontend/assets/49403564/350cbeca-4229-4111-9f9f-d67bac115b8e)
+
+To create a new service click on the _Add new resource_ button.
+
+![046-Select-Create-Resource](https://github.com/laraminones/BAE-Frontend/assets/49403564/bb1b61a2-8b8b-469a-9598-0ed4e66496e3)
+
+Resource's creation form has three steps. On the first step, related to the resource's general information, you should provide the resource's name and optionally its description.
+
+![047-Create-Resource-General](https://github.com/laraminones/BAE-Frontend/assets/49403564/e823e2f4-e79a-46b2-83db-81bb18055f5a)
+
+The second step is where you can (optionally) add characteristics related to the resource.
+
+![048-Create-Resource-Chars](https://github.com/laraminones/BAE-Frontend/assets/49403564/f8c60041-199d-46af-bee7-0fc06c5a5139)
+
+In order to do that you should click on the _Create new characteristic_ button and a creation form will be displayed. In this form you can select the type of characteristic that you want to create (i.e. String, Number or Number Range) by clicking on the type dropdown button.
+
+![049-Create-Resource-Chars-Form](https://github.com/laraminones/BAE-Frontend/assets/49403564/4daa5101-905f-4227-b83e-e7d0aec458f9)
+![036-Create-Service-Chars-Select-Type](https://github.com/laraminones/BAE-Frontend/assets/49403564/0d6c65bf-2c9c-43b5-84c3-9fff58e8ac42)
+
+Once you've selected the type of characteristic that you want to create you should fill the name and description fields and add at least one value by filling its fields and clicking on the _Plus_ button next to them.
+
+![050-Create-Resource-Add-Value](https://github.com/laraminones/BAE-Frontend/assets/49403564/e5b5429e-68af-4cf0-86bb-6e2f44500190)
+
+Additionally you can delete any value you've created by clicking on the _Delete_ button next to the value itself and select the default value for the characteristic by clicking on the check button of the specific value (the one with the blue check next to it is the default value).  
+
+Whenever you finish filling the characteristic's information you should click the _Save characteristic_ button.
+
+![051-Create-Resource-Save-Char](https://github.com/laraminones/BAE-Frontend/assets/49403564/5e899d74-421a-44f8-8281-3433b23d0837)
+
+On the characteristic's list preview you can also remove any characteristic by clicking the _Delete_ button next to it.
+
+![052-Create-Resource-Char-List](https://github.com/laraminones/BAE-Frontend/assets/49403564/f226655b-474c-4148-82df-0e5493c1916c)
+
+If you're done with the characteristics you can click the _Finish_ button which will lead you to the resource's preview.
+
+![053-Create-Resource-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/6fa997fd-5323-46ae-b340-0b2966eeefd6)
+
+Finally in order to create the resource click on the _Create resource_ button.
+
+Sellers can also update their resources. To do that, click on the _Edit_ button of the resource to open the update view.
+
+![054-Select-Update-Resource](https://github.com/laraminones/BAE-Frontend/assets/49403564/8c6cb385-cb48-4498-833b-cf2f524b9d3f)
+
+Then, update the fields you want to modify, click on _Next_ over the steps and then click on _Update Resource_.
+
+![055-Update-Resource](https://github.com/laraminones/BAE-Frontend/assets/49403564/7fedcc62-33cc-478b-afec-820353bb49af)
+![056-Update-Resource-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/7bfe3649-8fff-4179-a769-7cc3351de478)
 
