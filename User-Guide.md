@@ -493,3 +493,8 @@ If you want to access offer's full information you can click on _View Details_ i
 ![124-Product-Details-Compliance](https://github.com/laraminones/BAE-Frontend/assets/49403564/edcf4eaf-c45c-4fb2-ad97-fd301352d3a5)
 ![125-ProductDetails-Price-Chars-Attach](https://github.com/laraminones/BAE-Frontend/assets/49403564/6434e446-7c1e-4e81-8891-7665f6551afb)
 ![126-ProductDetails-License-Rels](https://github.com/laraminones/BAE-Frontend/assets/49403564/3da077ca-6e05-4d4d-9455-228b9defd7de)
+
+Additionally, customers can select a specific catalogue of offerings. In order to do that they should click the _Catalogues_ button on the main website's header. In this view the existing catalogues will appear a list of cards, you can access to one specific catalogue by clicking on its card (e.g. click on "Computing Services" catalog). This will lead you to a search view with the same behavior as the main one explained before but filtered by the catalog shown on its breadcrumb.
+
+![127-Search-Catalogues](https://github.com/laraminones/BAE-Frontend/assets/49403564/dd5ac3f0-b062-47ef-9e48-9067ce66d8e0)
+![128-Search-Catalogues-Computing](https://github.com/laraminones/BAE-Frontend/assets/49403564/9894a129-5ffe-4219-9c8c-5bd26720747f)
