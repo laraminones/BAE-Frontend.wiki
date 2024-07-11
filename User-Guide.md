@@ -1,16 +1,15 @@
-# User Guide
 This user guide contains a description of the different tasks that can be performed in the Business API Ecosystem using its web interface. This section is organized so the actions related to a particular user role are grouped together.
 
-## Using Organizations
+# Using Organizations
 The Business API Ecosystem supports organizations as defined by the FIWARE IdM. These organizations can use the system as if they were users, being possible to create organizations catalogs and offerings or acquire them.
 
 If the user belongs to an organization this platform makes them log as that organization. If needed, the platform allows changing the session so the user can be logged as other organizations that them belong or as the user themself. To do that, it is used the Change Session option of the user menu.
 
 ![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/61a18a9a-2d7f-4fbc-827b-918565158bdd)
 
-## Profile Configuration
+# Profile Configuration
 
-### General
+## General
 
 All the users of the system can configure their profile, so they can configure their personal information as well as their billing addresses and contact mediums.
 
@@ -41,7 +40,7 @@ Furthermore, if you need to update any of the created contact mediums you should
 
 ![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/169a96fd-aab4-4b1d-ae0b-7f8c009a9016)
 
-### Billing addresses
+## Billing addresses
 
 In the Contact Medium section, there are two different tabs. On the one hand, the Shipping addresses tab, where you can register the shipping addresses you will be able to use when creating orders and purchasing products.
 
