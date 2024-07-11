@@ -363,3 +363,107 @@ Update the required values, click over _Next_ buttons (or directly on the step t
 Additionally on the update product view you can verify the product's certificates by clicking the _Verify Certificates_ button.
 
 ![090-Update-Product-Verify-Certs](https://github.com/laraminones/BAE-Frontend/assets/49403564/2642e2e7-6b75-4f3e-a38f-8039c6b99862)
+
+## Manage Product Offerings
+
+Product Offerings are the entities that contain the pricing models and revenue sharing info used to monetize a product specification. To list your product offerings, go to _My Offerings_ section and click on _Offer_.
+
+![091-Product-Offerings](https://github.com/laraminones/BAE-Frontend/assets/49403564/c1fba9f6-179d-4f4d-9324-bd8e7fd1dcd7)
+
+The existing product offerings can be filtered by state clicking on _Filter by state_ and choose the appropriate properties.
+
+![092-Offer-Filters](https://github.com/laraminones/BAE-Frontend/assets/49403564/7f6f3328-51aa-4482-8d2e-92a5d412d6fb)
+
+To create a new offering click on _Add new product offer_.
+
+![093-Select-Create-Offer](https://github.com/laraminones/BAE-Frontend/assets/49403564/c99b9e1f-5f3c-496c-9fce-5091b81b6079)
+
+![094-Create-Offer-General](https://github.com/laraminones/BAE-Frontend/assets/49403564/2dafe06c-da5d-4c94-91e3-711ad8d9f7b2)
+
+In the displayed form, include the basic info of the offering. Including, its name, version and an optional description. Once the information has been provided click on _Next_.
+
+![095-Create-Offer-GeneralDone](https://github.com/laraminones/BAE-Frontend/assets/49403564/56688368-79f3-489a-98f3-e41c8071f8b6)
+
+In the next step, you can choose whether your offering is a bundle or not. In this case, offering bundles are logical containers that allow you to provide new pricing models when a set of offerings are acquired together. Once selected click on _Next_.
+
+![096-Create-Offer-Bundle](https://github.com/laraminones/BAE-Frontend/assets/49403564/0e4c170b-6062-4b71-bb46-52f9bf9443cb)
+
+If you want to create a bundle you will be required to include at least two bundled offerings.
+
+![097-Create-Offer-Bundle-Selected](https://github.com/laraminones/BAE-Frontend/assets/49403564/854da96e-6f4f-4a28-bae7-e59c2f07ab86)
+
+In the next step you have to select the product specification that is going to be monetized in the current offering. Once selected click on _Next_.
+
+![098-Create-Offer-ProdSpec](https://github.com/laraminones/BAE-Frontend/assets/49403564/9fa60cd6-e122-463a-a647-3e643f564193)
+
+Then, you have to select the catalogue where you want to publish you offering and click on _Next_.
+
+![099-Create-Offer-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/a3ebed14-6512-4876-993b-92f9365312fb)
+
+In the next step, you can optionally choose categories for you offering. Once done, click on _Next_.
+
+![100-Create-Offer-Categories](https://github.com/laraminones/BAE-Frontend/assets/49403564/5c25a006-4370-45c3-913a-fc36dc4e0be7)
+
+Next, it is possible to include the License or terms and conditions to be applied to the offering being created. In order to do that click the _Create License_ button, fill the fields and click _Next_ once you're done.
+
+![101-Create-Offer-License](https://github.com/laraminones/BAE-Frontend/assets/49403564/6107ff78-5ba8-4560-97af-6cbd23dc5cd5)
+![102-Create-Offer-License](https://github.com/laraminones/BAE-Frontend/assets/49403564/3d570803-59fb-4285-bf67-d42a9ad4ed9c)
+
+The next step is the most important for the offering. In the displayed form you can create different price plans for you offering, which will be selectable by customers when acquiring the offering. If you do not include any price plan the offering it is considered free.
+
+To include a new price plan the first step is clicking on _New Price Plan_.
+
+![103-Create-Offer-Price-Plans](https://github.com/laraminones/BAE-Frontend/assets/49403564/19d62bcb-e91b-4925-9ec2-e621daffe743)
+
+For creating the price plan, you have to provide a name, and an optional description. Then, you have to choose the type of price plan between the provided options.
+
+The available types are: one time for payments that are made once when purchasing the offering, recurring for charges that are made periodically (e.g a monthly payment), usage for charges that are calculated applying the pricing model to the actual usage made of the acquired service and custom for price models that don't fit on any of the price types mentioned before.
+
+Note: Whenever you add a custom price to the offer you'll only be able to add custom price models. On the other hand, if you add any of the other pricing models then you won't be able to add a custom one.
+
+If you choose custom, you only have to add the price name and its description.
+
+![106-Create-Offer-Price-Custom](https://github.com/laraminones/BAE-Frontend/assets/49403564/d8cb711f-e631-4f62-b5a3-a9d3467fb693)
+
+Once you're done click _Save price_.
+
+![107-Create-Offer-Price-Custom-List](https://github.com/laraminones/BAE-Frontend/assets/49403564/a12cc21f-0f00-4df1-a252-d525e5a804dc)
+
+If you choose one time, you have to provide the price and the currency. Once you're done click _Save price_.
+
+![108-Create-Offer-OneTime](https://github.com/laraminones/BAE-Frontend/assets/49403564/13f36b0b-7789-40b8-9189-87122896d261)
+
+If you choose recurring, you have to provide the price, the currency, and the period between charges. Once you're done click _Save price_.
+
+![109-Create-Offer-Recurring](https://github.com/laraminones/BAE-Frontend/assets/49403564/3ec7794c-bfbe-430b-b412-8a6e7665f8b5)
+
+If you choose usage, you have to provide the unit to be accounted, the currency, and the price per unit. Once you're done click _Save price_.
+
+![110-Create-Offer-Usage](https://github.com/laraminones/BAE-Frontend/assets/49403564/ab238c4a-5a8c-4f03-b2e6-4c56085b44ba)
+
+In addition to the basic pricing models it is possible to include price alterations using the Price Alteration section. In this regard, it is possible to provide two types of alterations: (1) Price components, enable to extend the model with a complementary pricing (e.g an initial or recurring fixed payment in a usage model). (2) fees and discounts, which are applied to the original model when some condition is satisfied (e.g a 2% discount when more that 10k calls has been made)
+
+![111-Create-Offer-PriceAlter1](https://github.com/laraminones/BAE-Frontend/assets/49403564/022cb7d8-536e-4c5d-9766-61af5eca94ff)
+![112-Create-Offer-PriceAlter2](https://github.com/laraminones/BAE-Frontend/assets/49403564/3fd9412c-d84a-414a-86d4-545028755516)
+
+You can update or remove plans by clicking on the corresponding action button.
+
+![113-Create-Offer-Prices-List](https://github.com/laraminones/BAE-Frontend/assets/49403564/2270c805-c78f-47ca-8013-3b66bf74589b)
+
+Once you have created you pricing model click on _Next_.
+
+In the last step a review of the offer to create is shown. If everything is okay click _Finish_.
+
+![114-Create-Offer-Review1](https://github.com/laraminones/BAE-Frontend/assets/49403564/a713b538-4e9a-431a-a764-4391d1c5342b)
+![115-Create-Offer-Review2](https://github.com/laraminones/BAE-Frontend/assets/49403564/e10795f0-fd6c-439b-b51f-a8108d949fe7)
+
+Sellers can also edit their offerings. To do that click on the _Edit_ button next to the offering to be updated.
+
+![116-Select-Update-Offer](https://github.com/laraminones/BAE-Frontend/assets/49403564/0db21557-37e0-45c4-8813-40f2e8512f59)
+
+In the displayed form, update the required values, click over _Next_ buttons (or directly on the step that you want to go) and once you've finished click on _Update offer_. Note that for start selling you offering you have to update its status to Launched.
+
+![116-Update-Offer](https://github.com/laraminones/BAE-Frontend/assets/49403564/c790628f-63dd-403f-9341-00a10e49d245)
+![117-Update-Offer-Review1](https://github.com/laraminones/BAE-Frontend/assets/49403564/f2364573-6bb3-40ee-b0ba-14fcdec6cf0b)
+![118-Update-Offer-Review2](https://github.com/laraminones/BAE-Frontend/assets/49403564/f5c49809-ee7c-4166-889f-3cd511c4f4f9)
+
