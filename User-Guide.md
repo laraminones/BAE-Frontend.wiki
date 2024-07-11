@@ -277,9 +277,77 @@ Whenever you've finished adding certifications you should click on _Next_ button
 
 ![067-Create-Product-Compliance-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/f34b3b86-2075-4aa4-99a6-f3d25cf07fa9)
 
-The next step in the creation of a product is including its characteristics. For including a new characteristic click on _Create new characteristic_.
+The next step in the creation of a product is including its characteristics. For including a new characteristic click on _Create new characteristic_ and a creation form will be displayed.
 
 ![068-Create-Product-Chars](https://github.com/laraminones/BAE-Frontend/assets/49403564/5fbe9d4c-8af8-427d-9cd0-4c1c45e5bb65)
 
+In this form you can select the type of characteristic that you want to create (i.e. String, Number or Number Range) by clicking on the type dropdown button.
 
+![069-Create-Product-Chars-Form](https://github.com/laraminones/BAE-Frontend/assets/49403564/4c8bca4d-7716-4af4-adf8-cfc585dfe3b1)
+![036-Create-Service-Chars-Select-Type](https://github.com/laraminones/BAE-Frontend/assets/49403564/0d6c65bf-2c9c-43b5-84c3-9fff58e8ac42)
 
+Once you've selected the type of characteristic that you want to create you should fill the name and description fields and add at least one value by filling its fields and clicking on the _Plus_ button next to them.
+
+![070-Create-Product-Chars-Add-Value](https://github.com/laraminones/BAE-Frontend/assets/49403564/12318683-f686-490e-a471-988c2f28744c)
+
+Additionally you can delete any value you've created by clicking on the _Delete_ button next to the value itself and select the default value for the characteristic by clicking on the check button of the specific value (the one with the blue check next to it is the default value). 
+
+Whenever you finish filling the characteristic's information you should click the _Save characteristic_ button.
+
+![071-Create-Product-Save-Char](https://github.com/laraminones/BAE-Frontend/assets/49403564/506605b7-99c6-46c8-b78c-4ec3211e755f)
+
+On the characteristic's list preview you can also remove any characteristic by clicking the _Delete_ button next to it.
+
+![072-Create-Product-Chars-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/c9d83b73-dc67-4a69-ac67-477f1a44dce3)
+
+If you're done with the characteristics you can click the _Next_ button.
+
+In the next step you can add as many resources as you want to the product by clicking on the check button next to them and then click _Next_.
+
+![073-Create-Product-Resources](https://github.com/laraminones/BAE-Frontend/assets/49403564/e526ccaf-64a6-488a-9f22-78e4b4d4eaf9)
+
+The same way as in the previous step, in this step you can add services to the product.
+
+![074-Create-Product-Services](https://github.com/laraminones/BAE-Frontend/assets/49403564/1139b555-ac6d-49c6-9892-ad4aad684a9b)
+
+In the next step you can include a picture for your product and add as many files (such as images, PDF documentation, etc.) as you want to the product as attachments.
+
+![075-Create-Product-Attachment](https://github.com/laraminones/BAE-Frontend/assets/49403564/b240c056-a04b-4255-abd1-07be6103b6de)
+
+If you want to add a picture for your product you have two options, providing an URL pointing to the picture or directly uploading it.
+
+![076-Create-Product-Attachment-Image](https://github.com/laraminones/BAE-Frontend/assets/49403564/21804c9a-57b3-4cc5-b232-112fcf3cc11e)
+
+If you want to add other files you can do it by clicking on the _Add new attachment_ button. Here you should fill the attachment's name and upload the file. Once provided click _Save attachment_.
+
+![077-Create-Product-Attachment-File-Form](https://github.com/laraminones/BAE-Frontend/assets/49403564/6c512fa8-eae7-42f1-ac05-a1cedab87083)
+
+![078-Create-Product-Attachment-Save](https://github.com/laraminones/BAE-Frontend/assets/49403564/962a2a66-4e47-4ef6-9240-91b69d49bce5)
+
+Additionally you can remove added attachments by clicking the _Delete_ button next to it. 
+
+Whenever you've finished adding attachments click _Next_.
+
+![079-Create-Product-Attachment-Next](https://github.com/laraminones/BAE-Frontend/assets/49403564/ad968cba-c459-4285-beb5-47d6ebb0f2d0)
+
+In the next step, you can specify relationships of the product you are creating with other of your product specs.
+
+![080-Create-Product-Relationships](https://github.com/laraminones/BAE-Frontend/assets/49403564/019bbd2e-99b6-4e5d-bbf0-78a814461d41)
+
+If you want to add any relationship to your product click _Add new relationship_. 
+
+![081-Create-Product-Relationship-Create](https://github.com/laraminones/BAE-Frontend/assets/49403564/88ae9625-6f29-4a7a-a192-c6e2d82e6817)
+
+You should select the relationship's type by clicking on the _Relationship Type_ dropdown and the product with the product to created will be related by clicking on its row on the table. Once you're done click _Save Relationship_.
+![082-Create-Product-Select-Rel-Type](https://github.com/laraminones/BAE-Frontend/assets/49403564/55cc0e5f-d62b-4953-b246-7f8ce74438b6)
+![083-Create-Product-Save-Rel](https://github.com/laraminones/BAE-Frontend/assets/49403564/ce9495ef-7063-4572-8573-b1847cc80805)
+
+Whenever you've finished adding relationships to the product click _Finish_.
+
+![084-Create-Product-relationship-Finish](https://github.com/laraminones/BAE-Frontend/assets/49403564/bd758943-2278-452a-a9a7-8f8baef65d27)
+
+In the last step a review of the product to create is shown. If everything is okay click _Create product_.
+
+![085-Create-Product-Preview1](https://github.com/laraminones/BAE-Frontend/assets/49403564/8afc5978-d677-4e88-aba4-a4b85d07bc97)
+![086-Create-Product-Preview2](https://github.com/laraminones/BAE-Frontend/assets/49403564/86a22a85-5213-49b6-ae6d-5a9163ae2a03)
+![087-Create-Product-Preview3](https://github.com/laraminones/BAE-Frontend/assets/49403564/6c01430b-0beb-4bea-a6cd-f878a53f313b)
