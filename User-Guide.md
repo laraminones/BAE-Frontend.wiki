@@ -1,0 +1,50 @@
+# User Guide
+This user guide contains a description of the different tasks that can be performed in the Business API Ecosystem using its web interface. This section is organized so the actions related to a particular user role are grouped together.
+
+## Using Organizations
+The Business API Ecosystem supports organizations as defined by the FIWARE IdM. These organizations can use the system as if they were users, being possible to create organizations catalogs and offerings or acquire them.
+
+If the user belongs to an organization this platform makes them log as that organization. If needed, the platform allows changing the session so the user can be logged as other organizations that them belong or as the user themself. To do that, it is used the Change Session option of the user menu.
+
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/61a18a9a-2d7f-4fbc-827b-918565158bdd)
+
+## Profile Configuration
+
+### General
+
+All the users of the system can configure their profile, so they can configure their personal information as well as their billing addresses and contact mediums.
+
+To configure the user profile, the first step is opening the Profile section located in the user menu.
+
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/8748e189-cf8b-41b3-9955-a2a82d1088a9)
+
+In the displayed view, it can be seen that some information related to the account is already included (Username, Email, Access token). This information is the one provided by the IdM after the login process.
+
+The profile to be updated depends on whether the user is acting on behalf an organization or himself. In both cases, to update the profile, fill in the required information and click on Update.
+
+For users, personal information is provided.
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/a910a1f7-62a7-46ba-8ebb-53bc4d3bf48d)
+_Note: Only the Name and Lastname fields are mandatory._
+
+For organizations, general organization info is provided.
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/69af4e5b-548f-48a9-83c8-f705e3564f0a)
+In this case, Organizations are allowed to change its name and add/update contact mediums.
+In order to do that, you should select the medium type (i.e. Email, Postal Address or Phone Number), fill the required fields and click on Save. Once you've created as many contact mediums as you need you should click on Update.
+
+In the following images an example of each contact medium creation form is shown.
+
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/468917c7-e4ae-4a37-8ed6-453f16ee0184)
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/26fd2188-cb2c-423f-8d9d-4f61dab1ca83)
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/950002b2-0871-44ce-9674-3eef5e7dcd22)
+
+Furthermore, if you need to update any of the created contact mediums you should click the _Edit_ button (example shown in the following image). The same goes if you need to delete a contact medium, in this case you should click the _Delete_ button.
+
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/169a96fd-aab4-4b1d-ae0b-7f8c009a9016)
+
+### Billing addresses
+
+In the Contact Medium section, there are two different tabs. On the one hand, the Shipping addresses tab, where you can register the shipping addresses you will be able to use when creating orders and purchasing products.
+
+To create a shipping address, fill in the fields and click on Create
+
+
