@@ -88,7 +88,7 @@ Additionally, it is possible to filter the shown categories by its state. To do 
 
 # Seller
 
-If the user of the Business API Ecosystem has the Seller role, they will be able to monetize their products by creating, catalogs, product specifications and product offerings. All these objects are managed accessing _My Offerings_ section located in the user menu.
+If the user of the Business API Ecosystem has the Seller role, they will be able to monetize their products by creating, catalogues, service specifications, resource specifications, product specifications and product offerings. All these objects are managed accessing _My Offerings_ section located in the user menu.
 
 ![020-Select-MyOfferings](https://github.com/laraminones/BAE-Frontend/assets/49403564/b6b37a7b-5062-413c-9559-9a5d2186fa1f)
 
@@ -120,8 +120,59 @@ Then, update the fields you want to modify, click on _Next_ and then click on _U
 ![028-Update-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/c74c3aa9-569e-4767-a95c-e097ad018f37)
 ![029-Finish-Update-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/3d02f0ce-9eea-4082-b794-506d5aa5a201)
 
+## Manage service specifications
 
+This section contains the services the seller has created.
 
+![030-Service-Spec-Section](https://github.com/laraminones/BAE-Frontend/assets/49403564/225725f6-0b78-4496-b4d7-1997623bf411)
 
+Additionally, it is possible to filter the shown services by its state. To do that, click on _Filter by state_ and choose the required parameters.
 
+![031-Filter-Service-By-State](https://github.com/laraminones/BAE-Frontend/assets/49403564/9003e50a-d34f-4b61-90c9-dfe413831631)
+
+To create a new service click on the _Add new service_ button.
+
+![032-Select-Create-Service](https://github.com/laraminones/BAE-Frontend/assets/49403564/f577f7d6-5e5e-4301-8ea7-c7577611c9ce)
+
+Service's creation form has three steps. On the first step, related to the service's general information, you should provide the service's name and optionally its description.
+
+![033-Create-Service-General](https://github.com/laraminones/BAE-Frontend/assets/49403564/c9efb49e-7cba-42d5-8750-198107c8af10)
+
+The second step is where you can (optionally) add characteristics related to the service.
+
+![034-Create-Service-Chars](https://github.com/laraminones/BAE-Frontend/assets/49403564/78e73129-f81a-40cd-b501-35984bc78fb0)
+
+In order to do that you should click on the _Create new characteristic_ button and a creation form will be displayed. In this form you can select the type of characteristic that you want to create (i.e. String, Number or Number Range) by clicking on the type dropdown button.
+
+![035-Create-Service-Chars-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/7eda8640-5727-4b0d-92c9-4863e2a638e1)
+![036-Create-Service-Chars-Select-Type](https://github.com/laraminones/BAE-Frontend/assets/49403564/0d6c65bf-2c9c-43b5-84c3-9fff58e8ac42)
+
+Once you've selected the type of characteristic that you want to create you should fill the name and description fields and add at least one value by filling its fields and clicking on the _Plus_ button next to them.
+
+![037-Create-Service-Char-Add-Val](https://github.com/laraminones/BAE-Frontend/assets/49403564/a81c83da-ecde-4321-bc38-f93df90cd449)
+
+Additionally you can delete any value you've created by clicking on the _Delete_ button next to the value itself. 
+
+Whenever you finish filling the characteristic's information you should click the _Save characteristic_ button.
+
+![038-Create-Service-Save-Char](https://github.com/laraminones/BAE-Frontend/assets/49403564/8c889fdc-1eb0-432e-832a-efdf7f58a32e)
+
+On the characteristic's list preview you can also remove any characteristic by clicking the _Delete_ button next to it.
+
+![039-Create-Service-Char-List](https://github.com/laraminones/BAE-Frontend/assets/49403564/24cb3583-5021-4b3c-b52e-349c5b639165)
+
+If you're done with the characteristics you can click the _Finish_" button which will lead you to the service's preview.
+
+![040-Create-Service-Preview](https://github.com/laraminones/BAE-Frontend/assets/49403564/a7124851-728b-4866-be1c-62e15991cb79)
+
+Finally in order to create the service click on the _Create service_ button.
+
+Sellers can also update their services. To do that, click on the _Edit_ button of the service to open the update view.
+
+![041-Select-update-service](https://github.com/laraminones/BAE-Frontend/assets/49403564/8166d3c6-0631-4c8a-aee1-0b13e053514d)
+
+Then, update the fields you want to modify, click on _Next_ over the steps and then click on _Update Service_.
+
+![042-Update-Service](https://github.com/laraminones/BAE-Frontend/assets/49403564/872a4c61-f6ad-478b-8666-2476ea925b24)
+![043-Update-Service-Finish](https://github.com/laraminones/BAE-Frontend/assets/49403564/a57a47ce-91bc-496c-976b-bdfbec513c51)
 
