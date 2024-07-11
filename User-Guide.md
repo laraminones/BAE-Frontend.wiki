@@ -49,12 +49,14 @@ To create a billing address, fill in the fields and click on Add billing address
 ![009-Create-Billing-Address](https://github.com/laraminones/BAE-Frontend/assets/49403564/2d26b0b8-5aa0-463f-ad63-61bee9aaacba)
 
 To update a billing address, click the _Edit_ button of the specific address, change the wanted fields and click on _Update billing address_.
+
 ![010-CreatedBilling](https://github.com/laraminones/BAE-Frontend/assets/49403564/bbff243b-7e8f-4deb-a988-dfd21d31ab8e)
 ![011-Update-Billing-Address](https://github.com/laraminones/BAE-Frontend/assets/49403564/4aaadf25-74e1-4cb1-947f-c44aabfc18a6)
 
 # Admin
 
 If the user of the Business API Ecosystem is an admin, he will be able to access the Administration section of the web portal. This section is located in the user menu.
+
 ![012-Adinitration-Section](https://github.com/laraminones/BAE-Frontend/assets/49403564/ffa60bd3-c61c-4422-8f8c-29bcd65bfce9)
 
 ## Manage categories
@@ -75,6 +77,7 @@ Categories in the Business API Ecosystem can be nested, so you can choose a pare
 ![016-Create-Nested-Category](https://github.com/laraminones/BAE-Frontend/assets/49403564/768069f5-e8b5-4f6c-a1e3-d2374dd2779d)
 
 Existing categories can be updated. To edit a category click on the _Edit_ button of the specific category.
+
 ![017-Select-Update-Category](https://github.com/laraminones/BAE-Frontend/assets/49403564/8228b827-6f7e-4f01-b285-7868a95c4190)
 
 Then edit the corresponding fields, click on _Next_ and then on _Update category_.
