@@ -351,3 +351,15 @@ In the last step a review of the product to create is shown. If everything is ok
 ![085-Create-Product-Preview1](https://github.com/laraminones/BAE-Frontend/assets/49403564/8afc5978-d677-4e88-aba4-a4b85d07bc97)
 ![086-Create-Product-Preview2](https://github.com/laraminones/BAE-Frontend/assets/49403564/86a22a85-5213-49b6-ae6d-5a9163ae2a03)
 ![087-Create-Product-Preview3](https://github.com/laraminones/BAE-Frontend/assets/49403564/6c01430b-0beb-4bea-a6cd-f878a53f313b)
+
+Sellers can update their products. To do that click the _Edit_ button next to the product specification to be updated.
+
+![088-Select-Update-Product](https://github.com/laraminones/BAE-Frontend/assets/49403564/ea5ba528-3265-4561-9325-d74141b6a6df)
+
+Update the required values, click over _Next_ buttons (or directly on the step that you want to go) and once you've finished click on _Update product_. Note that for start selling an offering that includes the product specification you will be required to change its status to Launched.
+
+![089-Update-Product](https://github.com/laraminones/BAE-Frontend/assets/49403564/c0df9f6b-1281-4b09-904f-6f1c893cb2cb)
+
+Additionally on the update product view you can verify the product's certificates by clicking the _Verify Certificates_ button.
+
+![090-Update-Product-Verify-Certs](https://github.com/laraminones/BAE-Frontend/assets/49403564/2642e2e7-6b75-4f3e-a38f-8039c6b99862)
