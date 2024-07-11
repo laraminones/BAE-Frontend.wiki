@@ -81,12 +81,47 @@ Then edit the corresponding fields, click on _Next_ and then on _Update category
 ![018-Update-Category](https://github.com/laraminones/BAE-Frontend/assets/49403564/7e51ec8f-ad37-4888-b923-dfd568245761)
 ![019-Finish-Update-Category](https://github.com/laraminones/BAE-Frontend/assets/49403564/267df901-96bf-4b9a-8e28-b6ce28271516)
 
+Additionally, it is possible to filter the shown categories by its state. To do that, click on _Filter by state_ and choose the required parameters.
+
+![023-Filter-Categories-By-State](https://github.com/laraminones/BAE-Frontend/assets/49403564/9b6a1c2c-28f6-4641-a4d8-acdf414feb08)
+
+
 # Seller
 
 If the user of the Business API Ecosystem has the Seller role, they will be able to monetize their products by creating, catalogs, product specifications and product offerings. All these objects are managed accessing _My Offerings_ section located in the user menu.
 
 ![020-Select-MyOfferings](https://github.com/laraminones/BAE-Frontend/assets/49403564/b6b37a7b-5062-413c-9559-9a5d2186fa1f)
 
-## Manage catalogs
+## Manage catalogues
+
+The Catalogues section is the one that is open by default when the seller accesses _My Offerings_ section. This section contains the catalogues the seller has created.
+
+![021-Catalogs-Section](https://github.com/laraminones/BAE-Frontend/assets/49403564/363a3519-c3b7-4c98-8e30-4b71b1c69295)
+
+Additionally, it is possible to filter the shown catalogues by its state. To do that, click on _Filter by state_ and choose the required parameters.
+
+![022-Filter-Catalog-By-State](https://github.com/laraminones/BAE-Frontend/assets/49403564/75c0eb8e-6c24-4d1e-be42-b99e44e63409)
+
+To create a new catalogue click on the _Add new catalogue_ button.
+
+![024-Select-Create-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/8c4d22a1-bdea-44d0-b699-dcb3fb950b9c)
+
+Then, provide a name and an optional description for the catalogue. Once you have filled the fields, click on _Next_, and then on _Create Catalogue_.
+
+![025-Create-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/1b8a6a14-bdd6-413c-8be2-efb73a9e2d29)
+![026-Finish-Create-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/b13d7b92-1ad8-42e1-9a67-69f1b7dfda5e)
+
+Sellers can also update their catalogs. To do that, click on the _Edit_ button of the catalog to open the update view.
+
+![027-Select-Update-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/f3766fb5-b4c0-4ef2-b9d4-3692713e851f)
+
+Then, update the fields you want to modify, click on _Next_ and then click on _Update Catalogue_. In this view, it is possible to change the Status of the catalogue. To start monetizing the catalogue, and make it appear in the Home you have to change its status to Launched.
+
+![028-Update-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/c74c3aa9-569e-4767-a95c-e097ad018f37)
+![029-Finish-Update-Catalog](https://github.com/laraminones/BAE-Frontend/assets/49403564/3d02f0ce-9eea-4082-b794-506d5aa5a201)
+
+
+
+
 
 
