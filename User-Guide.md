@@ -36,14 +36,36 @@ In the following images an example of each contact medium creation form is shown
 ![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/26fd2188-cb2c-423f-8d9d-4f61dab1ca83)
 ![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/950002b2-0871-44ce-9674-3eef5e7dcd22)
 
-Furthermore, if you need to update any of the created contact mediums you should click the _Edit_ button (example shown in the following image). The same goes if you need to delete a contact medium, in this case you should click the _Delete_ button.
+Furthermore, if you need to update any of the created contact mediums you should click the _Edit_ button (example shown in the following image) of the specific contact medium and change the wanted fields. The same goes if you need to delete a contact medium, in this case you should click the _Delete_ button.
 
 ![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/169a96fd-aab4-4b1d-ae0b-7f8c009a9016)
 
 ## Billing addresses
 
-In the Contact Medium section, there are two different tabs. On the one hand, the Shipping addresses tab, where you can register the shipping addresses you will be able to use when creating orders and purchasing products.
+In the Billing addresses section both Users and Organizations have the same view where the are able to create/update Billing Addresses.
 
-To create a shipping address, fill in the fields and click on Create
+To create a billing address, fill in the fields and click on Add billing address.
 
+![009-Create-Billing-Address](https://github.com/laraminones/BAE-Frontend/assets/49403564/2d26b0b8-5aa0-463f-ad63-61bee9aaacba)
+
+To update a billing address, click the _Edit_ button of the specific address, change the wanted fields and click on _Update billing address_.
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/bbff243b-7e8f-4deb-a988-dfd21d31ab8e)
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/4aaadf25-74e1-4cb1-947f-c44aabfc18a6)
+
+# Admin
+
+If the user of the Business API Ecosystem is an admin, he will be able to access the Administration section of the web portal. This section is located in the user menu.
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/ffa60bd3-c61c-4422-8f8c-29bcd65bfce9)
+
+## Manage categories
+
+Admin users are authorized to create the system categories that can be used by Sellers to categorize their catalogs, products, and offerings.
+
+To create categories, go to the Administration section, and click on _Add New category_.
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/3fc495ca-b001-42fb-b1f8-0f26921342a0)
+
+Then, provide a name and an optional description for the category. Once the information has been included, click on _Next-, and then on _Create category_.
+
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/5a3efcb0-0566-412e-83f4-c4ff9c70c0e3)
+![image](https://github.com/laraminones/BAE-Frontend/assets/49403564/f2576fdb-7c90-4844-9f7a-e30c3449144c)
 
