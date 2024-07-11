@@ -470,7 +470,8 @@ In the displayed form, update the required values, click over _Next_ buttons (or
 # Customer
 
 All of the users of the system have by default the Customer role. Customers are able to create orders for acquiring offerings.
-Note: At this moment the purchase of offerings is disabled, so the Customers can just navigate over the marketplace.
+
+_Note: At this moment the purchase of offerings is disabled, so the Customers can just navigate over the marketplace._
 
 ## List Available Offerings
 
@@ -478,7 +479,7 @@ All the available (Launched) offerings appear in the _Search_ page of the websit
 
 ![119-Search](https://github.com/laraminones/BAE-Frontend/assets/49403564/7211f12a-b7d9-4caa-a37e-4729d81d6d40)
 
-Customers can filter the shown offerings by category using the categories dropdown and choosing the wanted ones.
+Customers can search offerings by keyword using the provided search bar and filter the shown offerings by category using the categories dropdown and choosing the wanted ones.
 
 ![120-Search-Filtered](https://github.com/laraminones/BAE-Frontend/assets/49403564/f9c38d7a-8621-4ef5-98c6-1df96ff3c749)
 
@@ -498,3 +499,27 @@ Additionally, customers can select a specific catalogue of offerings. In order t
 
 ![127-Search-Catalogues](https://github.com/laraminones/BAE-Frontend/assets/49403564/dd5ac3f0-b062-47ef-9e48-9067ce66d8e0)
 ![128-Search-Catalogues-Computing](https://github.com/laraminones/BAE-Frontend/assets/49403564/9894a129-5ffe-4219-9c8c-5bd26720747f)
+
+## Home page
+
+Finally, the customers can also checkout the information provided on the website's home page.
+
+The first thing that appears on the home page is it's banner which has two buttons in it: (1) _Learn More_ button which leads to the project's website and (2) _Watch video_ button which leads to a project's informative video.
+
+Right under the banner, there is a search bar. Here you can write whatever keyword you want to search by and then when you click the search button this will lead you to the _Search_ page filtering the offerings by that keyword.
+
+The next section is the _How It Works_ section which explains what customers and providers can do over the website. The _Contact Us_ buttons on this section will lead you to an easy application form in order to join the project. The _Explore the Catalogue_ button will lead you to the _Search_ page.
+
+![129-HomePage1](https://github.com/laraminones/BAE-Frontend/assets/49403564/179e2f06-0a55-4674-a0ff-ea54d555d4ba)
+
+Right under the last section is the _Featured offerings_ section which shows a small portion of the available offerings on the website. (Note that this cards behave the same way as the ones on the _Search_ page.)
+
+![130-HomePage2](https://github.com/laraminones/BAE-Frontend/assets/49403564/3b9f89b0-8456-427b-a1ea-f21137424393)
+
+The next thing on the Home page is the _Platform benefits_ section which basically shows a list of benefits that this platform offers.
+
+![131-HomePage3](https://github.com/laraminones/BAE-Frontend/assets/49403564/e753ab02-2715-410f-9e25-6a7aa854025c)
+
+The last section of the Home page is the _Explore the Distributed Open Marketplace Project_ section which shows some information about the project.
+
+![132-HomePage4](https://github.com/laraminones/BAE-Frontend/assets/49403564/e0937e80-dc66-4cdb-aa54-c78100fb4621)
