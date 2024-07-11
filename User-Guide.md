@@ -467,3 +467,29 @@ In the displayed form, update the required values, click over _Next_ buttons (or
 ![117-Update-Offer-Review1](https://github.com/laraminones/BAE-Frontend/assets/49403564/f2364573-6bb3-40ee-b0ba-14fcdec6cf0b)
 ![118-Update-Offer-Review2](https://github.com/laraminones/BAE-Frontend/assets/49403564/f5c49809-ee7c-4166-889f-3cd511c4f4f9)
 
+# Customer
+
+All of the users of the system have by default the Customer role. Customers are able to create orders for acquiring offerings.
+Note: At this moment the purchase of offerings is disabled, so the Customers can just navigate over the marketplace.
+
+## List Available Offerings
+
+All the available (Launched) offerings appear in the _Search_ page of the website, so they can be seen by customers.
+
+![119-Search](https://github.com/laraminones/BAE-Frontend/assets/49403564/7211f12a-b7d9-4caa-a37e-4729d81d6d40)
+
+Customers can filter the shown offerings by category using the categories dropdown and choosing the wanted ones.
+
+![120-Search-Filtered](https://github.com/laraminones/BAE-Frontend/assets/49403564/f9c38d7a-8621-4ef5-98c6-1df96ff3c749)
+
+Customers can open a small review of the offer by clicking on _View Details_.
+
+![121-Search-Select-View-Details](https://github.com/laraminones/BAE-Frontend/assets/49403564/c95fe395-4e9e-4067-a050-fdabba92a159)
+![122-Search-Offer-Review](https://github.com/laraminones/BAE-Frontend/assets/49403564/06006985-54c6-42eb-946d-912d6d1f6040)
+
+If you want to access offer's full information you can click on _View Details_ in the shown modal or just clicking on the image of the offer's main card. This will lead you to the offer's detail view. In it is shown the general info about the offering and its included product, its compliance profile, the price plans of the offering, the characteristics of the product, the product's attachments, product's license and the existing relationships.
+
+![123-Product-Details](https://github.com/laraminones/BAE-Frontend/assets/49403564/25cad854-41bb-46c5-ab13-454e36e4bc2a)
+![124-Product-Details-Compliance](https://github.com/laraminones/BAE-Frontend/assets/49403564/edcf4eaf-c45c-4fb2-ad97-fd301352d3a5)
+![125-ProductDetails-Price-Chars-Attach](https://github.com/laraminones/BAE-Frontend/assets/49403564/6434e446-7c1e-4e81-8891-7665f6551afb)
+![126-ProductDetails-License-Rels](https://github.com/laraminones/BAE-Frontend/assets/49403564/3da077ca-6e05-4d4d-9455-228b9defd7de)
